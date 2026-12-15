@@ -1,3 +1,17 @@
+# Vue Select · Component fork
+
+The main [Select component](src/components/Select.vue) connects the dropdown, option list and input. The [directives](src/directives/) and [mixins](src/mixins/) contain reusable behavior.
+
+## Explore locally
+
+Use the Yarn lockfile to install dependencies. Run `yarn serve` for the development environment or `yarn test` to run the component tests. The upstream documentation follows below.
+
+## Project origin
+
+This is a fork of [sagalbot/vue-select](https://github.com/sagalbot/vue-select). Credit for the original code and examples belongs to the upstream contributors. Follow the upstream project for current releases and support.
+
+---
+
 # vue-select ![Current Release](https://img.shields.io/github/release/sagalbot/vue-select.svg?style=flat-square) ![Release Date](https://img.shields.io/github/release-date/sagalbot/vue-select?style=flat-square) ![Bundle Size](https://flat.badgen.net/bundlephobia/min/vue-select) ![Monthly Downloads](https://img.shields.io/npm/dm/vue-select.svg?style=flat-square) [![Coverage Status](https://coveralls.io/repos/github/sagalbot/vue-select/badge.svg?branch=master)](https://coveralls.io/github/sagalbot/vue-select?branch=master) ![MIT License](https://img.shields.io/github/license/sagalbot/vue-select.svg?style=flat-square)
 
 > **Everything you wish the HTML `<select>` element could do, wrapped up into a lightweight, zero
